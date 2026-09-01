@@ -18,6 +18,9 @@ const ONDEMAND_URL = 'https://ondemand.us-west-1.saucelabs.com:443/wd/hub';
 *   'tunnelName': 'test-tunnel',
 * Update the code so that when the test runs, it navigates to bing.com, searches for 
 * Sauce Labs, and opens the Sauce Labs homepage from the search results.
+* Note: Bing sometimes shows a CAPTCHA when it detects automated tests. Sauce Connect usually helps avoid this, 
+* but it can still happen. If you hit a CAPTCHA even with Sauce Connect running, share your test link in your submission 
+* and move to Task II (Fallback). You will not lose points.
 * 
 * Task II: (Fallback — If skipping Bonus):
 * Skip the Bing search and navigate directly to saucelabs.com.
